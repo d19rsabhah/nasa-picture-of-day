@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+form {
+  margin: 20px;
+}
+
+#search-input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#current-image-container {
+  margin: 20px auto;
+  width: 80%;
+  background: black;
+  padding: 20px;
+}
+
+#current-image-container img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+#search-history {
+  list-style: none;
+  padding: 0;
+}
+
+#search-history li {
+  cursor: pointer;
+  color: skyblue;
+  margin: 5px;
+}
+
+#search-history li:hover {
+  text-decoration: underline;
+}
